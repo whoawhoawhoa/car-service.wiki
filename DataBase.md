@@ -1,3 +1,3 @@
 Структура БД
 <http://dbdesigner.net/designer/schema/127818>
-![default](https://user-images.githubusercontent.com/33696394/32982156-6b57995e-cc99-11e7-9a05-4f46a37b2d75.png)
+![default](https://user-images.githubusercontent.com/33733529/33031694-6c1deb72-ce38-11e7-87bd-c60d83961091.png)
