@@ -1,5 +1,7 @@
 [[Последовательность авторизации|https://user-images.githubusercontent.com/33696394/33485674-b380dc8c-d6c0-11e7-825e-3dbfb756f805.png]]
+
 [[Последовательность регистрации|https://user-images.githubusercontent.com/33696394/33485675-b3a059b8-d6c0-11e7-9b93-a4552021f1a0.png]]
+
 [[Последовательность заказа|https://user-images.githubusercontent.com/33696394/33485676-b3c007b8-d6c0-11e7-8c35-f700c7d9e6a2.png]]
 
 [[Use cases Клиент|https://user-images.githubusercontent.com/33842902/33138804-d957af6a-cfc4-11e7-86f8-dba44961fe88.png]]
